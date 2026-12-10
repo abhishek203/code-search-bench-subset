@@ -1,0 +1,56 @@
+artifacts = ["/app/answer.txt"]
+schema_version = "1.4"
+
+[task]
+name = "ladybird/flex-button-aspect-ratio-before-crash"
+description = "LadybirdBrowser/ladybird PR #14490: LibWeb: Don’t take a flex or grid button’s item for its content box (sandbox is the commit before the fix)"
+keywords = ["code-retrieval", "root-cause", "bug-present", "rust", "ladybird"]
+authors = [{ name = "source-graph-benchmark" }]
+
+[metadata]
+category = "code-retrieval"
+question_type = "function-name"
+repo = "LadybirdBrowser/ladybird"
+commit_sha = "acccaca15e2035394d3d6b4be1400873cf13d575"
+shape = "bug-present"
+answer_kind = "function"
+
+[metadata.provenance]
+repo = "LadybirdBrowser/ladybird"
+pr = 14490
+related_prs = []
+issue = 14488
+answer = "ancestor_facts_from_parent"
+answer_file = "Libraries/LibWeb/Rust/src/layout/layout_node_arena.rs"
+merge_commit = "e91afa3003c18e3cf86790be90e6966ee25a3781"
+pre_fix = true
+
+[metadata.review]
+confidence = "medium"
+risk = "A solver could defend anonymous_button_content_box in sizing_context.rs as the place that should check the display; also, the brief's signals rank the fix file 4th for some symptom-word searches, which is close to the top-3 reject line."
+likely_wrong_answers = ["anonymous_button_content_box", "automatic_minimum_size_from_aspect_ratio", "min_content_size_of_aspect_ratio_box_content", "wrap_button_contents_if_needed", "is_anonymous_button_content_box", "derive_ancestor_facts_for_node"]
+
+[verifier]
+timeout_sec = 120.0
+environment_mode = "shared"
+network_mode = "no-network"
+
+[agent]
+network_mode = "allowlist"
+allowed_hosts = [
+  "api.anthropic.com",
+  "api.openai.com",
+  "generativelanguage.googleapis.com",
+  "openrouter.ai",
+  "api.x.ai",
+  "bedrock-runtime.us-east-1.amazonaws.com",
+  "bedrock-runtime.us-east-2.amazonaws.com",
+  "bedrock-runtime.us-west-2.amazonaws.com",
+]
+
+[environment]
+build_timeout_sec = 1800.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+workdir = "/app/ladybird"

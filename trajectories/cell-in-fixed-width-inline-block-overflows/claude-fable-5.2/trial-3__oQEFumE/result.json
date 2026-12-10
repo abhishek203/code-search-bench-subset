@@ -1,0 +1,117 @@
+{
+    "id": "61cb8c6d-619a-41f4-8086-994e69ea950c",
+    "task_name": "ladybird/cell-in-fixed-width-inline-block-overflows",
+    "trial_name": "cell-in-fixed-width-inline-block__oQEFumE",
+    "trial_uri": "file://./.tools/hunt/jobs/bench-fable/cell-in-fixed-width-inline-block__oQEFumE",
+    "task_id": {
+        "path": "./.tools/hunt/tasks-bench/cell-in-fixed-width-inline-block-overflows"
+    },
+    "source": "tasks-bench",
+    "task_checksum": "126db269e38994ea3c60cabcb06e5b079260f163e89583c112e077ab66eb71d2",
+    "config": {
+        "task": {
+            "path": "./.tools/hunt/tasks-bench/cell-in-fixed-width-inline-block-overflows",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "tasks-bench"
+        },
+        "trial_name": "cell-in-fixed-width-inline-block__oQEFumE",
+        "trials_dir": "./.tools/hunt/jobs/bench-fable",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 140.0,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "pi",
+            "import_path": null,
+            "model_name": "amazon-bedrock/global.anthropic.claude-fable-5-2",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "thinking": "xhigh"
+            },
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "modal",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "5299e009-2858-4fe9-896b-f332e19082d8",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "pi",
+        "version": "1.8.0",
+        "model_info": {
+            "name": "global.anthropic.claude-fable-5-2",
+            "provider": "amazon-bedrock"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 7151729,
+        "n_cache_tokens": 7151611,
+        "n_output_tokens": 48255,
+        "cost_usd": 5.772686200000002,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-12-09T07:07:10.734552Z",
+    "finished_at": "2026-12-09T07:21:07.707737Z",
+    "environment_setup": {
+        "started_at": "2026-12-09T07:07:10.755236Z",
+        "finished_at": "2026-12-09T07:07:16.954490Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-09T07:07:16.954516Z",
+        "finished_at": "2026-12-09T07:07:38.477088Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-09T07:07:38.477154Z",
+        "finished_at": "2026-12-09T07:20:54.520640Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-09T07:21:01.461057Z",
+        "finished_at": "2026-12-09T07:21:06.236452Z"
+    },
+    "step_results": null
+}

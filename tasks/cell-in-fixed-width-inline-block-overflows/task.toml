@@ -1,0 +1,56 @@
+artifacts = ["/app/answer.txt"]
+schema_version = "1.4"
+
+[task]
+name = "ladybird/cell-in-fixed-width-inline-block-overflows"
+description = "LadybirdBrowser/ladybird PR #15731: LibWeb: Make the table generated inside an inline-block block-level (sandbox is the commit before the fix)"
+keywords = ["code-retrieval", "root-cause", "bug-present", "rust", "ladybird"]
+authors = [{ name = "source-graph-benchmark" }]
+
+[metadata]
+category = "code-retrieval"
+question_type = "function-name"
+repo = "LadybirdBrowser/ladybird"
+commit_sha = "2a8cf49a15247e87b28ca7b1455350513549aad3"
+shape = "bug-present"
+answer_kind = "function"
+
+[metadata.provenance]
+repo = "LadybirdBrowser/ladybird"
+pr = 15731
+related_prs = []
+issue = 15634
+answer = "generate_missing_parents"
+answer_file = "Libraries/LibWeb/Rust/src/layout/tree_plan/table_fixup.rs"
+merge_commit = "e9843dd8700a95a454c9078205d16417ac73db27"
+pre_fix = true
+
+[metadata.review]
+confidence = "medium"
+risk = "A solver who already knows the CSS table fixup rules could jump straight to the table fixup file, but they would still have to find the inline-table decision inside it."
+likely_wrong_answers = ["compute_table_width", "calculate_min_content_width", "compute_inline_block_width", "for_each_sequence_of_consecutive_children_matching", "is_inline_outside"]
+
+[verifier]
+timeout_sec = 120.0
+environment_mode = "shared"
+network_mode = "no-network"
+
+[agent]
+network_mode = "allowlist"
+allowed_hosts = [
+  "api.anthropic.com",
+  "api.openai.com",
+  "generativelanguage.googleapis.com",
+  "openrouter.ai",
+  "api.x.ai",
+  "bedrock-runtime.us-east-1.amazonaws.com",
+  "bedrock-runtime.us-east-2.amazonaws.com",
+  "bedrock-runtime.us-west-2.amazonaws.com",
+]
+
+[environment]
+build_timeout_sec = 1800.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+workdir = "/app/ladybird"

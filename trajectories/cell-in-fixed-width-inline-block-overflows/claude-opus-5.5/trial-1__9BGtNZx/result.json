@@ -1,0 +1,117 @@
+{
+    "id": "95aac349-fcd8-4f91-9a60-0c9320ec3b73",
+    "task_name": "ladybird/cell-in-fixed-width-inline-block-overflows",
+    "trial_name": "cell-in-fixed-width-inline-block__9BGtNZx",
+    "trial_uri": "file://./.tools/hunt/jobs/hist23/cell-in-fixed-width-inline-block__9BGtNZx",
+    "task_id": {
+        "path": "./.tools/hunt/tasks23/cell-in-fixed-width-inline-block-overflows"
+    },
+    "source": "tasks23",
+    "task_checksum": "5d981a389f31cec342ce8c448536bf2f1e2e3db6ab9667d270d513e10ba916d0",
+    "config": {
+        "task": {
+            "path": "./.tools/hunt/tasks23/cell-in-fixed-width-inline-block-overflows",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "tasks23"
+        },
+        "trial_name": "cell-in-fixed-width-inline-block__9BGtNZx",
+        "trials_dir": "./.tools/hunt/jobs/hist23",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 140.0,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "pi",
+            "import_path": null,
+            "model_name": "amazon-bedrock/us.anthropic.claude-opus-5-5",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "thinking": "xhigh"
+            },
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "modal",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "a6e707f8-9b5a-4836-ab35-3390adcb1c43",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "pi",
+        "version": "1.8.0",
+        "model_info": {
+            "name": "us.anthropic.claude-opus-5-5",
+            "provider": "amazon-bedrock"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 6045713,
+        "n_cache_tokens": 6045565,
+        "n_output_tokens": 30941,
+        "cost_usd": 2.8947049999999996,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-12-07T08:00:49.377584Z",
+    "finished_at": "2026-12-07T08:12:11.912707Z",
+    "environment_setup": {
+        "started_at": "2026-12-07T08:00:49.387822Z",
+        "finished_at": "2026-12-07T08:02:37.962232Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-07T08:02:37.962329Z",
+        "finished_at": "2026-12-07T08:02:57.031858Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-07T08:02:57.031954Z",
+        "finished_at": "2026-12-07T08:11:50.154231Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-07T08:12:02.809149Z",
+        "finished_at": "2026-12-07T08:12:11.254834Z"
+    },
+    "step_results": null
+}

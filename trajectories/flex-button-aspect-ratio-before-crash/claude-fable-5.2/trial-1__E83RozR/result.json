@@ -1,0 +1,117 @@
+{
+    "id": "97ddcb31-718f-4918-85e5-dfdf54f68c04",
+    "task_name": "ladybird/flex-button-aspect-ratio-before-crash",
+    "trial_name": "flex-button-aspect-ratio-before__E83RozR",
+    "trial_uri": "file://./.tools/hunt/jobs/bench-fable/flex-button-aspect-ratio-before__E83RozR",
+    "task_id": {
+        "path": "./.tools/hunt/tasks-bench/flex-button-aspect-ratio-before-crash"
+    },
+    "source": "tasks-bench",
+    "task_checksum": "77a723ea6881afe361013f45579b148a76e994df6af974996a87f66ff19a4d9f",
+    "config": {
+        "task": {
+            "path": "./.tools/hunt/tasks-bench/flex-button-aspect-ratio-before-crash",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "tasks-bench"
+        },
+        "trial_name": "flex-button-aspect-ratio-before__E83RozR",
+        "trials_dir": "./.tools/hunt/jobs/bench-fable",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": 140.0,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "pi",
+            "import_path": null,
+            "model_name": "amazon-bedrock/global.anthropic.claude-fable-5-2",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "thinking": "xhigh"
+            },
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "modal",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "5299e009-2858-4fe9-896b-f332e19082d8",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "pi",
+        "version": "1.8.0",
+        "model_info": {
+            "name": "global.anthropic.claude-fable-5-2",
+            "provider": "amazon-bedrock"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 10608839,
+        "n_cache_tokens": 10608677,
+        "n_output_tokens": 105496,
+        "cost_usd": 9.0146314,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-12-09T08:33:15.989732Z",
+    "finished_at": "2026-12-09T09:02:11.902819Z",
+    "environment_setup": {
+        "started_at": "2026-12-09T08:33:15.991707Z",
+        "finished_at": "2026-12-09T08:33:20.816175Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-09T08:33:20.816248Z",
+        "finished_at": "2026-12-09T08:33:40.628095Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-09T08:33:40.628586Z",
+        "finished_at": "2026-12-09T09:01:59.330868Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-09T09:02:06.296928Z",
+        "finished_at": "2026-12-09T09:02:10.039415Z"
+    },
+    "step_results": null
+}
